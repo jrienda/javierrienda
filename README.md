@@ -8,7 +8,7 @@ css/style.css       estilos y animaciones
 js/main.js          animación del texto letra a letra, aparición de tarjetas al hacer scroll y reproducción de vídeos
 assets/img/         imágenes de los proyectos
 assets/fonts/       Open Sauce One y Libre Caslon Text (autoalojadas)
-favicon.*           favicon pixel art
+favicon.*           favicon pixel art (estilo Game Boy)
 ```
 
 Los vídeos se sirven desde Cloudflare R2.
